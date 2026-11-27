@@ -10,11 +10,17 @@ const perguntas = [
         alternativas: [
             {
                 texto: "Isso é assustador!",
-                afirmacao: "afirmacao"
-            },
+                afirmacao: [
+                    "No inicio ficou com medo do que essa tecnologia pode fazer.",
+                    "Achou assustador pensar na velocidade na qual a tecnologia está avançando.",
+                ],
+                },
             {
                 texto: "Isso é maravilhoso!",
-                afirmacao: "afirmacao"
+                afirmacao:[
+                 "Quis saber como usar IA no seu dia a dia.",
+                 "Foi atrás de vídeos, artigos e mais informações sobre como utilizar essa tecnologia.",
+            ],
             }           
             
         ]
@@ -106,6 +112,11 @@ function respostaSelecionada(opcaoSelecionada){
     historiaFinal += afirmacoes + " ";
     atual++;
     mostraPergunta();
+}
+
+function aleatorio(lista){
+    const posicao = Math.random(Math.random() * lista.length);
+    return lista[posicao];
 }
 
 function mostraResultado(){
